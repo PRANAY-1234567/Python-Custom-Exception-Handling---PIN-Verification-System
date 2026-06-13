@@ -1,7 +1,6 @@
 class SecurityException(Exception):
     pass
 
-
 try:
     count = 0
 

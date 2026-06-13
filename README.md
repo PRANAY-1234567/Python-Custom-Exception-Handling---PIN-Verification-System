@@ -212,3 +212,5 @@ GitHub: https://github.com/
 ## 📄 License
 
 This project is open-source and available for educational and learning purposes.
+
+<img width="553" height="877" alt="image" src="https://github.com/user-attachments/assets/7f96e812-6c1b-48db-97e4-8ba505985e70" />

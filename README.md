@@ -215,5 +215,4 @@ This project is open-source and available for educational and learning purposes.
 
 <img width="553" height="877" alt="image" src="https://github.com/user-attachments/assets/7f96e812-6c1b-48db-97e4-8ba505985e70" />
 
-
 <img width="722" height="858" alt="image" src="https://github.com/user-attachments/assets/be3bd4d7-69b9-4cb6-9e35-947efe4e2ccb" />
